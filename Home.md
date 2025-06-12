@@ -1,1 +1,1 @@
-Welcome to the twit wiki!
+Documentacion en [esta pagina](https://github.com/juanmalvarez3/twit/wiki/Challenge-Tecnico-%E2%80%90-Documentaci%C3%B3n)
